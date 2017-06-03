@@ -1,0 +1,1 @@
+_Stefan Löfven Official Merchandise_ är sidan för alla er som älskar vår statsminister! Shoppa olika exklusiva prylar i vår webbshop så att resten av världen också kan få reda på vilket stort fan du är!!
